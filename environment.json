@@ -1,0 +1,472 @@
+{
+  "sha256": {
+    "scene.xml": "b7e33fd15d66b072a703196b09c5a5704d4304ba9fc46597af87c090def637ce",
+    "lift.py": "503895e9057bcec9d0d009f068d37e6897a7da8b1e4dc30c218627641501bc2c",
+    "run.py": "a20530ecbaf5567765cac9d12d9082424c106fbfd2feffc6a9462404c98fb41d",
+    "replay.py": "038093c7529aab21c7e42138146e5513612fa21a11cef79282a7a9a0334605d3",
+    "requirements.txt": "a3cba2217a0a32e149f7ad10eb3d45d49237c426d7c7813549d99dd2dc517155",
+    "meshes/DP_HB1_4F.STL": "b28a529aadb4a084912f3697b117ba43fd13c6f3136e48166b5dd1616d9f3eef",
+    "meshes/DP_HB1_TH.STL": "df2dcfc770ecf81e893a65d28994ff608556156f4e9a0b447086ab6de485cd75",
+    "meshes/DP_Visual_HB1_TH.STL": "db4e895306f51b7cc369b01b705d276b6d69c773033d7e01c8bafbf2d1ecd7e8",
+    "meshes/DP_visual_HB1_4F.STL": "5123fd1776cfc82895f9f0b6ba4098522baaad9ebaaa3110ff1246775cfbd737",
+    "meshes/MCP_VL.STL": "350f66d656fef760a7f4f0c4a026951e9d831ca65a9c5e4e34825b694ed6b11a",
+    "meshes/elastomer_HB1_4F.STL": "88b214c5c614b4b5f0c7cf195a90825b41e20745b1b65442854b371ff065e858",
+    "meshes/elastomer_HB1_TH.STL": "437f363ca7a40b6e9b9152ebb81db249c51de71565cdb44b7df6e2cdf0da3312",
+    "meshes/right_MCP_VL_visual.STL": "ec48548aaafa6589112e9b609ed58f1b5e7ec0157ca15e0e4e8c93bff706a9d0",
+    "meshes/right_MP.STL": "98ad7e6e990f61857d6ad28860bba7e0dcba78761a513d60fdc527e9d56bbe8e",
+    "meshes/right_MP_visual.STL": "af867d754ae0f3d5c38610f72cf4699789c82bb0391c2a406e6924f76e850ec6",
+    "meshes/right_PP.STL": "ed975b59e2569759ff28a397dab71d84667161d3b90b41d625bc5e1f5ac6536c",
+    "meshes/right_PP_visual.STL": "aa8b0ac6b6a7769033daa149416035712b23b79af0a7ddeb83d62142f8ff8a14",
+    "meshes/right_hand_C_MC.STL": "8c52941db271e9331f0b32ec581c078af7f8cb372fb97f021d5b1dec2d2426ae",
+    "meshes/right_hand_C_MC_visual_.STL": "9234e513974246de38de76ce5f2a48078ebb014e890083219e2bd93caef55b60",
+    "meshes/right_pinky_MC.STL": "1f8207aff0f2f6ca2f1de1a8bbbbcd4183300bc3778d55821c2aae9b490b7dd3",
+    "meshes/right_pinky_MC_visual.STL": "5ae38bab4f573bd147e5a5e231eb399e2396575884cd36e574235258a048e53b",
+    "meshes/right_thumb_CMC_VL_visual.STL": "ebaf499965a51e4b539b7ec5481efbddaf2003b69d0e5e72425a430cecd187b0",
+    "meshes/right_thumb_MC.STL": "deb6d97eb2d7223d72c23ebb32f874644dcf78848389f14dcabe3016aae5dd6c",
+    "meshes/right_thumb_MCP_VL_visual.STL": "30d656738130093b7023100c73fac065a173aaba2e4314034c050c984005d634",
+    "meshes/right_thumb_MC_visual.STL": "81f4bf8c39117b7bf7a4f0fdeb577948056139a84927adc55e9b049434a41a3b",
+    "meshes/right_thumb_PP.STL": "795b35f943c4272314d5e72497aaea2ef998458b0259a6609577d3694aeff869",
+    "meshes/right_thumb_PP_visual.STL": "1024905f9af3ad14160ce55d2e1d98fb7028274f7b267bee8b057754eb165faa"
+  },
+  "mujoco": "3.6.0",
+  "numpy": "1.26.4",
+  "dt": 0.001,
+  "substeps": 10,
+  "max_steps": 15000,
+  "lift_m": 0.2,
+  "wrist": {
+    "linear_speed": 0.5,
+    "angular_speed": 3.0,
+    "linear_accel": 4.0,
+    "angular_accel": 16.0,
+    "force": 60.0,
+    "torque": 4.0,
+    "kp": 2000.0,
+    "kd": 100.0,
+    "kr": 12.0,
+    "kw": 0.55
+  },
+  "compensation": "qfrc_bias[:6] before norm limits",
+  "qpos0": [
+    -0.12,
+    0.0,
+    0.34,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.025,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "qvel0": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ctrl0": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "gravity": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "cube_mass": 0.1,
+  "cube_half_sizes": [
+    0.025,
+    0.025,
+    0.025
+  ],
+  "contact": {
+    "cube": {
+      "friction": [
+        1.0,
+        0.003,
+        0.0001
+      ],
+      "solref": [
+        0.006,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ],
+      "priority": [
+        1
+      ],
+      "condim": [
+        3
+      ]
+    },
+    "table": {
+      "friction": [
+        1.0,
+        0.003,
+        0.0001
+      ],
+      "solref": [
+        0.006,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ],
+      "priority": [
+        1
+      ],
+      "condim": [
+        3
+      ]
+    }
+  },
+  "body_order": [
+    "world",
+    "right_hand_C_MC",
+    "right_thumb_CMC_VL",
+    "right_thumb_MC",
+    "right_thumb_MCP_VL",
+    "right_thumb_PP",
+    "right_thumb_DP",
+    "right_index_MCP_VL",
+    "right_index_PP",
+    "right_index_MP",
+    "right_index_DP",
+    "right_middle_MCP_VL",
+    "right_middle_PP",
+    "right_middle_MP",
+    "right_middle_DP",
+    "right_ring_MCP_VL",
+    "right_ring_PP",
+    "right_ring_MP",
+    "right_ring_DP",
+    "right_pinky_MC",
+    "right_pinky_MCP_VL",
+    "right_pinky_PP",
+    "right_pinky_MP",
+    "right_pinky_DP",
+    "cube"
+  ],
+  "geom_order": [
+    "table",
+    "right_hand_C_MC_visual",
+    "right_hand_C_MC",
+    "geom_3",
+    "right_thumb_MC_visual",
+    "right_thumb_MC",
+    "geom_6",
+    "right_thumb_PP_visual",
+    "right_thumb_PP",
+    "right_thumb_DP_visual",
+    "right_thumb_DP",
+    "right_thumb_elastomer_visual",
+    "right_thumb_elastomer",
+    "geom_13",
+    "geom_14",
+    "right_index_PP_visual",
+    "right_index_PP",
+    "right_index_MP_visual",
+    "right_index_MP",
+    "right_index_DP_visual",
+    "right_index_DP",
+    "right_index_elastomer_visual",
+    "right_index_elastomer",
+    "geom_23",
+    "geom_24",
+    "right_middle_PP_visual",
+    "right_middle_PP",
+    "right_middle_MP_visual",
+    "right_middle_MP",
+    "right_middle_DP_visual",
+    "right_middle_DP",
+    "right_middle_elastomer_visual",
+    "right_middle_elastomer",
+    "geom_33",
+    "geom_34",
+    "right_ring_PP_visual",
+    "right_ring_PP",
+    "right_ring_MP_visual",
+    "right_ring_MP",
+    "right_ring_DP_visual",
+    "right_ring_DP",
+    "right_ring_elastomer_visual",
+    "right_ring_elastomer",
+    "right_pinky_MC_visual",
+    "right_pinky_MC",
+    "geom_45",
+    "geom_46",
+    "right_pinky_PP_visual",
+    "right_pinky_PP",
+    "right_pinky_MP_visual",
+    "right_pinky_MP",
+    "right_pinky_DP_visual",
+    "right_pinky_DP",
+    "right_pinky_elastomer_visual",
+    "right_pinky_elastomer",
+    "cube"
+  ],
+  "finger_order": [
+    {
+      "actuator": "right_thumb_CMC_FE_ctrl",
+      "joint": "right_thumb_CMC_FE",
+      "range": [
+        -0.17449999999999988,
+        1.9199
+      ]
+    },
+    {
+      "actuator": "right_thumb_CMC_AA_ctrl",
+      "joint": "right_thumb_CMC_AA",
+      "range": [
+        -0.3491,
+        0.3491
+      ]
+    },
+    {
+      "actuator": "right_thumb_MCP_FE_ctrl",
+      "joint": "right_thumb_MCP_FE",
+      "range": [
+        -0.5236000000000001,
+        1.3963
+      ]
+    },
+    {
+      "actuator": "right_thumb_MCP_AA_ctrl",
+      "joint": "right_thumb_MCP_AA",
+      "range": [
+        -0.3491,
+        0.3491
+      ]
+    },
+    {
+      "actuator": "right_thumb_IP_ctrl",
+      "joint": "right_thumb_IP",
+      "range": [
+        0.0,
+        1.7453
+      ]
+    },
+    {
+      "actuator": "right_index_MCP_FE_ctrl",
+      "joint": "right_index_MCP_FE",
+      "range": [
+        -0.17453293000000003,
+        1.5708
+      ]
+    },
+    {
+      "actuator": "right_index_MCP_AA_ctrl",
+      "joint": "right_index_MCP_AA",
+      "range": [
+        -0.3491,
+        0.3491
+      ]
+    },
+    {
+      "actuator": "right_index_PIP_ctrl",
+      "joint": "right_index_PIP",
+      "range": [
+        0.0,
+        1.7453
+      ]
+    },
+    {
+      "actuator": "right_index_DIP_ctrl",
+      "joint": "right_index_DIP",
+      "range": [
+        0.0,
+        1.3963
+      ]
+    },
+    {
+      "actuator": "right_middle_MCP_FE_ctrl",
+      "joint": "right_middle_MCP_FE",
+      "range": [
+        -0.17453293000000003,
+        1.5708
+      ]
+    },
+    {
+      "actuator": "right_middle_MCP_AA_ctrl",
+      "joint": "right_middle_MCP_AA",
+      "range": [
+        -0.3491,
+        0.3491
+      ]
+    },
+    {
+      "actuator": "right_middle_PIP_ctrl",
+      "joint": "right_middle_PIP",
+      "range": [
+        0.0,
+        1.7453
+      ]
+    },
+    {
+      "actuator": "right_middle_DIP_ctrl",
+      "joint": "right_middle_DIP",
+      "range": [
+        0.0,
+        1.3963
+      ]
+    },
+    {
+      "actuator": "right_ring_MCP_FE_ctrl",
+      "joint": "right_ring_MCP_FE",
+      "range": [
+        -0.17453293000000003,
+        1.5708
+      ]
+    },
+    {
+      "actuator": "right_ring_MCP_AA_ctrl",
+      "joint": "right_ring_MCP_AA",
+      "range": [
+        -0.3491,
+        0.3491
+      ]
+    },
+    {
+      "actuator": "right_ring_PIP_ctrl",
+      "joint": "right_ring_PIP",
+      "range": [
+        0.0,
+        1.7453
+      ]
+    },
+    {
+      "actuator": "right_ring_DIP_ctrl",
+      "joint": "right_ring_DIP",
+      "range": [
+        0.0,
+        1.3963
+      ]
+    },
+    {
+      "actuator": "right_pinky_CMC_ctrl",
+      "joint": "right_pinky_CMC",
+      "range": [
+        0.0,
+        0.2618
+      ]
+    },
+    {
+      "actuator": "right_pinky_MCP_FE_ctrl",
+      "joint": "right_pinky_MCP_FE",
+      "range": [
+        -0.17453293000000003,
+        1.5708
+      ]
+    },
+    {
+      "actuator": "right_pinky_MCP_AA_ctrl",
+      "joint": "right_pinky_MCP_AA",
+      "range": [
+        -0.3491,
+        0.3491
+      ]
+    },
+    {
+      "actuator": "right_pinky_PIP_ctrl",
+      "joint": "right_pinky_PIP",
+      "range": [
+        0.0,
+        1.7453
+      ]
+    },
+    {
+      "actuator": "right_pinky_DIP_ctrl",
+      "joint": "right_pinky_DIP",
+      "range": [
+        0.0,
+        1.3963
+      ]
+    }
+  ]
+}
