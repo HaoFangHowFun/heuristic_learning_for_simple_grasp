@@ -1,0 +1,11 @@
+{
+  "source": "experiments/479/policy.py",
+  "bytes": 920,
+  "sha256": "d032105cdf81405aecd5577a44559372207bcfbaa1eff39561b2b2ded9f5e3f4",
+  "path": "freeze/nominal/policy.py",
+  "frozen": 1798710486.6685455,
+  "score": [
+    0,
+    14.505292107672846
+  ]
+}

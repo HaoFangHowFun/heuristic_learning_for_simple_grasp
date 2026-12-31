@@ -1,0 +1,31 @@
+{
+  "steps": 1080,
+  "first_pass": [
+    1080
+  ],
+  "table_last_ms": 623,
+  "peak_z_m": 0.2253714689016144,
+  "first_contact_ms": 594,
+  "air_frames": 457,
+  "air_missing": 0,
+  "min_air_fz": 0.9285211380192292,
+  "air_pairs": [
+    [
+      18,
+      20,
+      52
+    ]
+  ],
+  "min_air_vz": 0.007797787976302789,
+  "peak_vz": 0.5360647293251247,
+  "terminal_pairs": [
+    18,
+    20,
+    52
+  ],
+  "final_fz": 0.9810006029357885,
+  "final_z_m": 0.2253714689016144,
+  "max_depth_mm": 0.06797178295939107,
+  "prior_lift": 0.19987156653295354,
+  "final_lift": 0.20037146890161442
+}

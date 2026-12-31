@@ -1,0 +1,19 @@
+{
+  "x": 0,
+  "y": -1,
+  "z": 225,
+  "open": 0.18,
+  "squeeze": 0.005,
+  "bias": 0,
+  "index": 0,
+  "little": 0,
+  "fold": 0.95,
+  "prep": 0.32,
+  "reach": 0.7,
+  "ramp": 0.2,
+  "delay": 0.08,
+  "close": 0.3,
+  "settle": 0.1,
+  "speed": 0.32,
+  "acc": 0.16
+}

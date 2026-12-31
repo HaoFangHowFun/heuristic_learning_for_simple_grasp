@@ -1,0 +1,18 @@
+{
+  "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:31:56) [GCC 14.3.0]",
+  "mujoco": "3.6.0",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "MUJOCO_GL": "egl",
+  "threads": 1,
+  "nice": 12,
+  "seed": null,
+  "check": {
+    "steps": 2500,
+    "drift_m": 1.11e-08,
+    "table_N": 0.981,
+    "unloaded_travel_m": 0.25,
+    "reset": true
+  },
+  "environment_sha256": "60715cee0f059f95ec883809da7e7410dda37c2c3eecc258511e089cfd274ea6"
+}

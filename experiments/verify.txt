@@ -1,0 +1,6 @@
+initial equality ['qpos', 'qvel', 'ctrl', 'qfrc_applied', 'wrist_pose', 'wrist_twist', 'metrics', 'contacts', 'offsets', 'commands', 'environment']
+frozen equality ['qpos', 'qvel', 'ctrl', 'qfrc_applied', 'wrist_pose', 'wrist_twist', 'metrics', 'contacts', 'offsets', 'commands', 'environment']
+inspect initial separation 201 684 [685] 0.0
+records 500 review 455 partial 45
+steps 680689 elapsed 255.5908715724945
+review with nonpositive support after final table contact 1
